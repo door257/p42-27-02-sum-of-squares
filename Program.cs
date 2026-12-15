@@ -5,8 +5,8 @@ class Program
     // Верните сумму квадратов 1² + 2² + ... + n²
     static int SumOfSquares(int n)
     {
-        // TODO: напишите решение здесь
-        return 0;
+        long k = n;
+        return (int)(k * (k + 1) * (2 * k + 1) / 6);
     }
 
     static void Main()
